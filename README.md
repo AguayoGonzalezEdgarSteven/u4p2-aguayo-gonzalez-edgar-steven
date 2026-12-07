@@ -8,7 +8,7 @@
 ![Render](https://img.shields.io/badge/Deploy-Render-purple)
 ![GitHub](https://img.shields.io/badge/Code-GitHub-black)
 
-## Demo en vivo y repositorio
+## Demo en vivo y repositorio en vivo
 
 - **Repositorio GitHub:** https://github.com/AguayoGonzalezEdgarSteven/u4s8-aguayo-gonzalez-edgar-steven
 - **Sitio en Render:** https://u4s8-aguayo-gonzalez-edgar-steven.onrender.com
